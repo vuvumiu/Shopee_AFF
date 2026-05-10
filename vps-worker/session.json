@@ -1,0 +1,319 @@
+[
+  {
+    "name": "_QPWSDCXHZQA",
+    "value": "e53c4185-edaa-4756-949c-33bf0f1a8ad8",
+    "domain": "affiliate.shopee.vn",
+    "path": "/",
+    "expires": 1793607730,
+    "httpOnly": false,
+    "secure": false
+  },
+  {
+    "name": "REC7iLP4Q",
+    "value": "8a59afd1-a533-409e-a0be-cdd2cec32403",
+    "domain": "affiliate.shopee.vn",
+    "path": "/",
+    "expires": 1801384409,
+    "httpOnly": false,
+    "secure": false
+  },
+  {
+    "name": "_fbp",
+    "value": "fb.1.1762071733277.63455226060769444",
+    "domain": ".shopee.vn",
+    "path": "/",
+    "expires": 1777625628,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "SPC_F",
+    "value": "z3KY4YoxrZD8022tCyuWy1rLUxJVZ4hS",
+    "domain": ".shopee.vn",
+    "path": "/",
+    "expires": 1796631744.827463,
+    "httpOnly": false,
+    "secure": true
+  },
+  {
+    "name": "REC_T_ID",
+    "value": "0f6342d6-b7c5-11f0-9c05-46861c6ef179",
+    "domain": ".shopee.vn",
+    "path": "/",
+    "expires": 1796631744.827484,
+    "httpOnly": true,
+    "secure": true
+  },
+  {
+    "name": "SPC_CLIENTID",
+    "value": "ejNLWTRZb3hyWkQ4rvejritthrdmrzhs",
+    "domain": ".shopee.vn",
+    "path": "/",
+    "expires": 1804240718.75543,
+    "httpOnly": false,
+    "secure": false
+  },
+  {
+    "name": "_hjSessionUser_868286",
+    "value": "eyJpZCI6ImMzNWNkODBhLWY1ZGQtNTRmZS1hOGE0LTU4NDE2ZGMzYjJjOSIsImNyZWF0ZWQiOjE3NjIxMDA2Mzk4MjAsImV4aXN0aW5nIjp0cnVlfQ==",
+    "domain": ".shopee.vn",
+    "path": "/",
+    "expires": 1801375162,
+    "httpOnly": false,
+    "secure": true
+  },
+  {
+    "name": "_gid",
+    "value": "GA1.2.1552068214.1762590957",
+    "domain": ".shopee.vn",
+    "path": "/",
+    "expires": 1769935260,
+    "httpOnly": false,
+    "secure": false
+  },
+  {
+    "name": "SPC_SI",
+    "value": "BMP5aAAAAABic29KSDBFZ9P4iAIAAAAANk9KVHdWTlo=",
+    "domain": ".shopee.vn",
+    "path": "/",
+    "expires": 1769936030.098124,
+    "httpOnly": true,
+    "secure": true
+  },
+  {
+    "name": "_ga_VYF4T4BCNH",
+    "value": "GS2.1.s1764000692$o1$g0$t1764000692$j60$l0$h0",
+    "domain": ".shopee.vn",
+    "path": "/",
+    "expires": 1798560692.264351,
+    "httpOnly": false,
+    "secure": false
+  },
+  {
+    "name": "language",
+    "value": "vi",
+    "domain": ".shopee.vn",
+    "path": "/",
+    "expires": 1802494684.39465,
+    "httpOnly": false,
+    "secure": false
+  },
+  {
+    "name": "SC_DFP",
+    "value": "KvkMnrjfoJIaXGiJxeRBoTqgJnvTHYLo",
+    "domain": ".shopee.vn",
+    "path": "/",
+    "expires": 1802491233.277561,
+    "httpOnly": false,
+    "secure": true
+  },
+  {
+    "name": "_ga_3XVGTY3603",
+    "value": "GS2.1.s1767972962$o3$g1$t1767974622$j60$l0$h0",
+    "domain": ".shopee.vn",
+    "path": "/",
+    "expires": 1802534622.360251,
+    "httpOnly": false,
+    "secure": false
+  },
+  {
+    "name": "_ga_QLZF8ZGF0S",
+    "value": "GS2.1.s1768210644$o5$g0$t1768210644$j60$l0$h0",
+    "domain": ".shopee.vn",
+    "path": "/",
+    "expires": 1802770644.644069,
+    "httpOnly": false,
+    "secure": false
+  },
+  {
+    "name": "_fbc",
+    "value": "fb.1.1769622596094.IwY2xjawPnK5BleHRuA2FlbQIxMABicmlkETFQTll6YXNiV0tIdVhUTm55c3J0YwZhcHBfaWQQMjIyMDM5MTc4ODIwMDg5MgABHn0VlYDVi8z4OKXbxc7qQaFUJHL9wfV31khly_i5WppfRjkUmla1ISRAPl4e_aem_tVZBt97N8TzvqEPw4lNDYA",
+    "domain": ".shopee.vn",
+    "path": "/",
+    "expires": 1777625628,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "_med",
+    "value": "affiliates",
+    "domain": ".shopee.vn",
+    "path": "/",
+    "expires": 1772431160,
+    "httpOnly": false,
+    "secure": false
+  },
+  {
+    "name": "SPC_ST",
+    "value": ".MWlFSXhMZE1ZTjc5QU55bOuSvnAvT9KYeb3A8SAv17ylbPCCZw2eiosQaAC0Curj0aQN3TnAKEuO8PxaJNXbVOz8rfAstT7WGHkulFapyNaxgYCoGUt9ebrcP7A0H8r+zWrsIXx1negrk23vSLJpxY/Y6nXlvs5NBj0gg8PTbsn/vQmlWC6tgkYi+RlNESa6lza/shsUC25dP/9WiSCIA+Bmoirx12c2GbREtx1ecl3Re3xV1WdDeqZVPOAlTGvaxI8/QGQwlbVufgsFY7k0NQ==",
+    "domain": ".shopee.vn",
+    "path": "/",
+    "expires": 1804409630.098167,
+    "httpOnly": true,
+    "secure": true
+  },
+  {
+    "name": "SPC_U",
+    "value": "815647921",
+    "domain": ".shopee.vn",
+    "path": "/",
+    "expires": 1804409630.098214,
+    "httpOnly": false,
+    "secure": true
+  },
+  {
+    "name": "SPC_R_T_ID",
+    "value": "2HijgDVxXXjpHFTIsr2t3RGxRYINUVWXVybZtiMzHe7AKn4UElOMjFol7CuNg63VNZdWNc7WT1TorG9cwXCx49zPtwH5fPTNJzjj6EcvHIwvaaQbREsV8327UWvItzPI7t1XKPGKJk0MYuOmipycWM68b1kFHWmOL1yioiicFnQ=",
+    "domain": ".shopee.vn",
+    "path": "/",
+    "expires": 1804409630.098304,
+    "httpOnly": false,
+    "secure": true
+  },
+  {
+    "name": "SPC_R_T_IV",
+    "value": "NTZ4UWRERnlkelhBQnRPYw==",
+    "domain": ".shopee.vn",
+    "path": "/",
+    "expires": 1804409630.09792,
+    "httpOnly": false,
+    "secure": true
+  },
+  {
+    "name": "SPC_T_ID",
+    "value": "2HijgDVxXXjpHFTIsr2t3RGxRYINUVWXVybZtiMzHe7AKn4UElOMjFol7CuNg63VNZdWNc7WT1TorG9cwXCx49zPtwH5fPTNJzjj6EcvHIwvaaQbREsV8327UWvItzPI7t1XKPGKJk0MYuOmipycWM68b1kFHWmOL1yioiicFnQ=",
+    "domain": ".shopee.vn",
+    "path": "/",
+    "expires": 1804409630.098024,
+    "httpOnly": true,
+    "secure": true
+  },
+  {
+    "name": "SPC_T_IV",
+    "value": "NTZ4UWRERnlkelhBQnRPYw==",
+    "domain": ".shopee.vn",
+    "path": "/",
+    "expires": 1804409630.098073,
+    "httpOnly": true,
+    "secure": true
+  },
+  {
+    "name": "csrftoken",
+    "value": "JJGjMTGyj8OFHZF8A2rTTj1y3167QLAJ",
+    "domain": ".shopee.vn",
+    "path": "/",
+    "expires": -1,
+    "httpOnly": false,
+    "secure": false
+  },
+  {
+    "name": "language",
+    "value": "vi",
+    "domain": "affiliate.shopee.vn",
+    "path": "/",
+    "expires": -1,
+    "httpOnly": false,
+    "secure": false
+  },
+  {
+    "name": "_sapid",
+    "value": "89d8fb953dccfcfc8c8537977781d4f2d4ebbf542f7ab02d6006ec23",
+    "domain": "affiliate.shopee.vn",
+    "path": "/",
+    "expires": -1,
+    "httpOnly": false,
+    "secure": false
+  },
+  {
+    "name": "SPC_CDS_CHAT",
+    "value": "c787f1f1-ba24-4bcb-a72e-9168acc1e972",
+    "domain": ".shopee.vn",
+    "path": "/",
+    "expires": -1,
+    "httpOnly": false,
+    "secure": false
+  },
+  {
+    "name": "_gcl_au",
+    "value": "1.1.582869391.1769848359",
+    "domain": ".shopee.vn",
+    "path": "/",
+    "expires": 1777624359,
+    "httpOnly": false,
+    "secure": false
+  },
+  {
+    "name": "shopee_webUnique_ccd",
+    "value": "jUx5iyy2%2BBsnCfGjfHvC1A%3D%3D%7CRtU8nLAOT%2B26q48vxxbRLPXxR7chLS0GapBUHsbi1CUfuxUcX9hCF0S7%2FMdXx7j9ONx4l5sMtZU%3D%7C56p4k0tlnk3eeW6N%7C08%7C3",
+    "domain": "affiliate.shopee.vn",
+    "path": "/",
+    "expires": 1801384410,
+    "httpOnly": false,
+    "secure": false
+  },
+  {
+    "name": "ds",
+    "value": "ef78dea3dfb9a6434eb6a341b8365cb0",
+    "domain": "affiliate.shopee.vn",
+    "path": "/",
+    "expires": 1801384410,
+    "httpOnly": false,
+    "secure": false
+  },
+  {
+    "name": "AMP_TOKEN",
+    "value": "%24NOT_FOUND",
+    "domain": ".shopee.vn",
+    "path": "/",
+    "expires": 1769852459,
+    "httpOnly": false,
+    "secure": false
+  },
+  {
+    "name": "_ga",
+    "value": "GA1.2.599776247.1762071733",
+    "domain": ".shopee.vn",
+    "path": "/",
+    "expires": 1804408860.014949,
+    "httpOnly": false,
+    "secure": false
+  },
+  {
+    "name": "_gali",
+    "value": "offer%24Menu",
+    "domain": ".shopee.vn",
+    "path": "/",
+    "expires": 1769849658,
+    "httpOnly": false,
+    "secure": false
+  },
+  {
+    "name": "_dc_gtm_UA-61914164-6",
+    "value": "1",
+    "domain": ".shopee.vn",
+    "path": "/",
+    "expires": 1769849688,
+    "httpOnly": false,
+    "secure": false
+  },
+  {
+    "name": "_ga_4GPP1ZXG63",
+    "value": "GS2.1.s1769848340$o628$g1$t1769849629$j60$l0$h1478347462",
+    "domain": ".shopee.vn",
+    "path": "/",
+    "expires": 1804409629.765706,
+    "httpOnly": false,
+    "secure": false
+  },
+  {
+    "name": "SPC_EC",
+    "value": ".WEprUWduUExNOFRBb21Ld2I0auOwm5DwN3OJCoiOHM7HWvric9PXdTVxuo9wQvBxNV2iqRSbCgLvoedIaxxHkYGP6JwgwhEdogwHG6u6ryvKvxVx7L1Glcu9T8UP8Wjg1xWCYhTv9wkD2yiuIcPMB3Yycvln21OBW98WnrvZ9rj8WLSGat4STejfd68HBhb0tNE/Tf/C+YRiyXWG+6lbvoirXZ2w3NZ2oKplLvuNtMNc2Gr1zEg6JajpE6ymqR06i+rxvnXDYcBDhJ18xc+4EA==",
+    "domain": ".shopee.vn",
+    "path": "/",
+    "expires": 1804409630.098257,
+    "httpOnly": true,
+    "secure": true
+  }
+]

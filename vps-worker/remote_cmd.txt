@@ -1,0 +1,6 @@
+open root:Shopee@2026@103.232.121.96
+call cd /root/shopee-worker
+call pm2 restart shopee-worker
+call sleep 5
+call pm2 logs --lines 30
+exit
